@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>myafia — Health Education & Care</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <link rel="icon" href="../Pictures/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="../Pictures/favicon-32.png" />
+<link rel="apple-touch-icon" href="../Pictures/apple-touch-icon.png" />
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <nav class="top-nav">
+    <a href="dashbord.html" class="logo">
+      <img src="../Pictures/myafia-icon-nav.png" alt="MyAfia logo" class="logo-img" />
+      <span class="logo-text">my<span>afia</span></span>
+    </a>
+
+    <div class="search-container">
+      <span class="search-icon">🔍</span>
+      <input type="text" class="search-bar" placeholder="Search symptoms, topics or hospitals..." />
+    </div>
+
+    <div class="nav-links">
+      <a href="#" class="nav-btn" data-service="education">📚 <span>Education</span></a>
+      <a href="#" class="nav-btn" data-service="consult">👨‍⚕️ <span>Consult</span></a>
+      <a href="#" class="nav-btn" data-service="hospital">🏥 <span>Hospitals</span></a>
+      <a href="#" class="nav-btn" data-service="ambulance">🚑 <span>Emergency</span></a>
+      <a href="#" class="nav-btn" data-service="About us">👥<span>About Us</span></a>
+      <a href="C:\Users\welim\Downloads\myAfia\Frontend\Services.html" class="nav-btn" data-service="Services">💼 <span>Services</span></a>
+      <div class="profile-btn">👤</div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero" style="--hero-bg: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80')">
+    <div class="hero-content" id="heroContent">
+      <h1 class="hero-title" id="heroTitle">Symptom<br>Checker</h1>
+
+      <div class="meta-row" id="heroMeta">
+        <span class="meta-pill rating">★ 4.8</span>
+        <span class="meta-pill">Free</span>
+        <span class="meta-pill genre">Health Tool</span>
+      </div>
+
+      <p class="hero-desc" id="heroDesc">
+        Describe your symptoms and get an instant summary of possible conditions, 
+        recommended next steps, and trusted medicine guidance. Always consult a 
+        real doctor for serious concerns — this is for education only.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" id="heroPrimaryBtn">▶ Start Check</a>
+        <a href="#" class="btn-secondary" id="heroSecondaryBtn">ⓘ See More</a>
+      </div>
+    </div>
+
+    <!-- BOTTOM SERVICE CARDS -->
+    <div class="services-row">
+      <div class="service-card card-edu" data-service="education">
+        <div class="card-bg">
+          <div class="card-icon">📚</div>
+          <div class="card-title">Health<br>Education</div>
+        </div>
+      </div>
+
+      <div class="service-card card-doc" data-service="consult">
+        <div class="card-bg">
+          <div class="card-icon">👨‍⚕️</div>
+          <div class="card-title">Consult<br>a Doctor</div>
+        </div>
+      </div>
+
+      <div class="service-card card-hosp" data-service="hospital">
+        <div class="card-bg">
+          <div class="card-icon">🏥</div>
+          <div class="card-title">Find<br>Hospital</div>
+        </div>
+      </div>
+
+      <div class="service-card card-amb" data-service="ambulance">
+        <div class="card-bg">
+          <div class="card-icon">🚑</div>
+          <div class="card-title">Emergency<br>Ambulance</div>
+        </div>
+      </div>
+
+      <div class="service-card card-symp active" data-service="symptom">
+        <div class="card-bg">
+          <div class="card-icon">🩺</div>
+          <div class="card-title">Symptom<br>Checker</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RATINGS & REVIEWS SECTION -->
+  <section class="reviews-section" id="reviews">
+    <div class="reviews-container">
+      <div class="section-header">
+        <h2>What users say about <span>myafia</span></h2>
+        <p>Real feedback from people using our health tools and services</p>
+      </div>
+
+      <!-- Overall Rating Summary -->
+      <div class="rating-summary">
+        <div class="big-rating">
+          <div class="score">4.8</div>
+          <div class="stars">★★★★★</div>
+          <div class="count">based on 1,248 reviews</div>
+        </div>
+
+        <div class="rating-bars">
+          <div class="bar-row">
+            <span>5 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 78%"></div></div>
+            <span>78%</span>
+          </div>
+          <div class="bar-row">
+            <span>4 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 15%"></div></div>
+            <span>15%</span>
+          </div>
+          <div class="bar-row">
+            <span>3 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 5%"></div></div>
+            <span>5%</span>
+          </div>
+          <div class="bar-row">
+            <span>2 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 1%"></div></div>
+            <span>1%</span>
+          </div>
+          <div class="bar-row">
+            <span>1 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 1%"></div></div>
+            <span>1%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Cards -->
+      <div class="reviews-grid" id="reviewsGrid">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar">AK</div>
+            <div class="reviewer-info">
+              <h4>Amina K.</h4>
+              <div class="date">2 days ago</div>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">The symptom checker gave me clear next steps when I wasn’t sure if I needed to see a doctor. Very calming and easy to use.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar">JM</div>
+            <div class="reviewer-info">
+              <h4>James M.</h4>
+              <div class="date">5 days ago</div>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Found a nearby hospital in under a minute during an emergency. The ambulance request feature is a lifesaver.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar">SW</div>
+            <div class="reviewer-info">
+              <h4>Sarah W.</h4>
+              <div class="date">1 week ago</div>
+            </div>
+          </div>
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">Great health education summaries with useful video links. Would love more topics on mental wellness.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar">DO</div>
+            <div class="reviewer-info">
+              <h4>David O.</h4>
+              <div class="date">2 weeks ago</div>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Consulted a doctor online within 20 minutes. Clear advice and no stress. Highly recommend myafia.</p>
+        </div>
+      </div>
+
+      <!-- Leave a Review Form -->
+      <div class="leave-review">
+        <h3>Leave a review</h3>
+        <p>Share your experience so others can benefit too</p>
+
+        <form id="reviewForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reviewerName">Your name</label>
+              <input type="text" id="reviewerName" placeholder="e.g. Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Your rating</label>
+              <div class="star-select" id="starSelect">
+                <span data-value="1">★</span>
+                <span data-value="2">★</span>
+                <span data-value="3">★</span>
+                <span data-value="4">★</span>
+                <span data-value="5">★</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label for="reviewText">Your review</label>
+            <textarea id="reviewText" placeholder="Tell us what you liked or how we can improve..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-review">Submit Review</button>
+          <div class="form-message" id="formMessage">Thank you! Your review has been added.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
